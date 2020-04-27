@@ -1,5 +1,3 @@
-# tpn3-RoblesJP wiki
-
 ### PUNTO 2  
 **¿Qué es una wiki?**  
 Una sección de un repositorio para alojar documentación
